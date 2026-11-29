@@ -2,7 +2,6 @@ source "https://rubygems.org"
 
 gem "metanorma-cli", "1.2.6"
 gem "relaton-cli"
-
 # Ruby 4 bundled gems (versions#31)
 gem "base64"
 gem "benchmark"

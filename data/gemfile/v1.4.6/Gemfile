@@ -1,7 +1,6 @@
 source "https://rubygems.org"
 
 gem "metanorma-cli", "1.4.6"
-
 # Ruby 4 bundled gems (versions#31)
 gem "base64"
 gem "benchmark"

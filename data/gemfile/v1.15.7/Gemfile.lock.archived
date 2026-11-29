@@ -72,6 +72,9 @@ GEM
       scanf (~> 1.0)
       sxp (~> 2.0)
       unicode-types (~> 1.8)
+    emf2svg (1.4.3)
+      ffi (~> 1.0)
+      mini_portile2 (~> 2.6)
     emf2svg (1.4.3-aarch64-linux)
       ffi (~> 1.0)
     emf2svg (1.4.3-arm64-darwin)
@@ -107,6 +110,9 @@ GEM
     faraday-net_http_persistent (2.3.1)
       faraday (~> 2.5)
       net-http-persistent (>= 4.0.4, < 5)
+    faraday-retry (2.4.0)
+      faraday (~> 2.0)
+    ffi (1.17.4)
     ffi (1.17.4-aarch64-linux-gnu)
     ffi (1.17.4-aarch64-linux-musl)
     ffi (1.17.4-arm64-darwin)
@@ -466,6 +472,9 @@ GEM
     net-protocol (0.2.2)
       timeout
     nkf (0.2.0)
+    nokogiri (1.18.10)
+      mini_portile2 (~> 2.8.2)
+      racc (~> 1.4)
     nokogiri (1.18.10-aarch64-linux-gnu)
       racc (~> 1.4)
     nokogiri (1.18.10-aarch64-linux-musl)
@@ -595,6 +604,9 @@ GEM
     rack (3.2.6)
     rainbow (3.1.1)
     rake (13.4.2)
+    rake-compiler-dock (1.12.0)
+    rb_sys (0.9.130)
+      rake-compiler-dock (= 1.12.0)
     rchardet (1.10.0)
     rdf (3.3.4)
       bcp47_spec (~> 0.2)
@@ -1012,6 +1024,7 @@ GEM
     timeout (0.6.1)
     tokenizer (0.3.0)
     track_open_instances (0.1.15)
+    tsort (0.2.0)
     twitter_cldr (6.14.0)
       base64
       camertron-eprun
@@ -1058,6 +1071,8 @@ GEM
       lutaml-hal (~> 0.1.10)
       rainbow
       thor
+    wasmtime (41.0.1)
+      rb_sys (~> 0.9.124)
     wasmtime (41.0.1-aarch64-linux)
     wasmtime (41.0.1-aarch64-linux-musl)
     wasmtime (41.0.1-arm64-darwin)
@@ -1094,7 +1109,15 @@ PLATFORMS
   x86_64-linux-musl
 
 DEPENDENCIES
+  base64
+  benchmark
+  csv
+  faraday-retry
   metanorma-cli (= 1.15.7)
+  ostruct
+  tsort
+  uri
+  win32ole
 
 BUNDLED WITH
-   2.6.9
+  4.1.1
