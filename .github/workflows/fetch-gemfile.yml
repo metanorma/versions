@@ -88,6 +88,13 @@ jobs:
           # extracted pair against its own appended Gemfile.
           for d in data/gemfile/*/; do
             [ -f "$d/Gemfile" ] && [ -f "$d/Gemfile.lock.archived" ] || continue
+            # Legacy private-distribution entries (metanorma-cli <= 1.4.x
+            # era) declare a second source (GitHub Packages) that CI cannot
+            # authenticate against; their archived locks are final. The
+            # multi-source Gemfile aborts bundler with exit 4 ("multiple
+            # global sources"), killing the whole loop (fetch-gemfile run
+            # 46273776475) - skip them untouched.
+            [ "$(grep -c '^source ' "$d/Gemfile")" -le 1 ] || continue
             cp "$d/Gemfile.lock.archived" "$d/Gemfile.lock"
             (cd "$d" && bundle lock)
             mv "$d/Gemfile.lock" "$d/Gemfile.lock.archived"
