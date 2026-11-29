@@ -31,6 +31,7 @@ GEM
       latex-decode (~> 0.0)
       racc (~> 1.7)
     bigdecimal (3.2.2)
+    bindata (2.5.1)
     camertron-eprun (1.1.1)
     cldr-plurals-runtime-rb (1.1.0)
     cliver (0.3.2)
@@ -78,11 +79,10 @@ GEM
       ffi (~> 1.0)
     emf2svg (1.4.3-x86_64-linux)
       ffi (~> 1.0)
-    excavate (0.3.7)
+    excavate (0.3.9)
       arr-pm (~> 0.0)
-      bundler (~> 2.3, >= 2.3.24)
       ffi-compiler2 (>= 2.2.2)
-      ffi-libarchive-binary (~> 0.3)
+      ffi-libarchive-binary (~> 0.4, >= 0.4.2)
       libmspack (~> 0.1)
       ruby-ole (~> 1.0)
       rubyzip (~> 2.3)
@@ -98,34 +98,10 @@ GEM
       ruby-progressbar (~> 1.11)
       terminal-table (~> 3.0)
       thor (~> 1.0)
-    extract_ttc (0.3.6)
-      bundler (~> 2.3, >= 2.3.22)
-      ffi (~> 1.0)
-      rake (~> 13)
-    extract_ttc (0.3.6-aarch64-linux)
-      bundler (~> 2.3, >= 2.3.22)
-      ffi (~> 1.0)
-      rake (~> 13)
-    extract_ttc (0.3.6-aarch64-linux-musl)
-      bundler (~> 2.3, >= 2.3.22)
-      ffi (~> 1.0)
-      rake (~> 13)
-    extract_ttc (0.3.6-arm64-darwin)
-      bundler (~> 2.3, >= 2.3.22)
-      ffi (~> 1.0)
-      rake (~> 13)
-    extract_ttc (0.3.6-x86_64-darwin)
-      bundler (~> 2.3, >= 2.3.22)
-      ffi (~> 1.0)
-      rake (~> 13)
-    extract_ttc (0.3.6-x86_64-linux)
-      bundler (~> 2.3, >= 2.3.22)
-      ffi (~> 1.0)
-      rake (~> 13)
-    extract_ttc (0.3.6-x86_64-linux-musl)
-      bundler (~> 2.3, >= 2.3.22)
-      ffi (~> 1.0)
-      rake (~> 13)
+    extract_ttc (0.3.7)
+      bindata (~> 2.5)
+      paint (~> 2.0)
+      thor (~> 1.4)
     faraday (2.7.12)
       base64
       faraday-net_http (>= 2.0, < 3.1)
@@ -136,6 +112,8 @@ GEM
     faraday-net_http_persistent (2.3.1)
       faraday (~> 2.5)
       net-http-persistent (>= 4.0.4, < 5)
+    faraday-retry (2.4.0)
+      faraday (~> 2.0)
     ffi (1.17.2)
     ffi (1.17.2-aarch64-linux-gnu)
     ffi (1.17.2-aarch64-linux-musl)
@@ -152,29 +130,36 @@ GEM
       rake
     ffi-libarchive (1.1.14)
       ffi (~> 1.0)
-    ffi-libarchive-binary (0.4.1)
-      bundler (~> 2.3, >= 2.3.22)
+    ffi-libarchive-binary (0.5.3)
       ffi (~> 1.0)
       ffi-libarchive (~> 1.0)
       mini_portile2 (~> 2.7)
       rake (~> 13.0)
-    ffi-libarchive-binary (0.4.1-aarch64-linux)
-      bundler (~> 2.3, >= 2.3.22)
+    ffi-libarchive-binary (0.5.3-aarch64-linux)
       ffi (~> 1.0)
       ffi-libarchive (~> 1.0)
       rake (~> 13.0)
-    ffi-libarchive-binary (0.4.1-arm64-darwin)
-      bundler (~> 2.3, >= 2.3.22)
+    ffi-libarchive-binary (0.5.3-aarch64-linux-gnu)
       ffi (~> 1.0)
       ffi-libarchive (~> 1.0)
       rake (~> 13.0)
-    ffi-libarchive-binary (0.4.1-x86_64-darwin)
-      bundler (~> 2.3, >= 2.3.22)
+    ffi-libarchive-binary (0.5.3-aarch64-linux-musl)
       ffi (~> 1.0)
       ffi-libarchive (~> 1.0)
       rake (~> 13.0)
-    ffi-libarchive-binary (0.4.1-x86_64-linux)
-      bundler (~> 2.3, >= 2.3.22)
+    ffi-libarchive-binary (0.5.3-arm64-darwin)
+      ffi (~> 1.0)
+      ffi-libarchive (~> 1.0)
+      rake (~> 13.0)
+    ffi-libarchive-binary (0.5.3-x86_64-darwin)
+      ffi (~> 1.0)
+      ffi-libarchive (~> 1.0)
+      rake (~> 13.0)
+    ffi-libarchive-binary (0.5.3-x86_64-linux-gnu)
+      ffi (~> 1.0)
+      ffi-libarchive (~> 1.0)
+      rake (~> 13.0)
+    ffi-libarchive-binary (0.5.3-x86_64-linux-musl)
       ffi (~> 1.0)
       ffi-libarchive (~> 1.0)
       rake (~> 13.0)
@@ -493,6 +478,7 @@ GEM
     ostruct (0.6.3)
     ox (2.14.23)
       bigdecimal (>= 3.0)
+    paint (2.3.0)
     parslet (2.0.0)
     plane1converter (0.0.1)
     plist (3.7.2)
@@ -504,35 +490,13 @@ GEM
       parslet
       thor
       unitsml
-    pngcheck (0.3.1)
-      bundler (~> 2.3, >= 2.3.22)
+    pngcheck (0.2.7)
       ffi (~> 1.0)
       mini_portile2 (~> 2.7)
-      rake (~> 13.0)
-    pngcheck (0.3.1-aarch64-linux)
-      bundler (~> 2.3, >= 2.3.22)
+    pngcheck (0.2.7-arm64-darwin)
       ffi (~> 1.0)
-      rake (~> 13.0)
-    pngcheck (0.3.1-aarch64-linux-musl)
-      bundler (~> 2.3, >= 2.3.22)
+    pngcheck (0.2.7-x86_64-darwin)
       ffi (~> 1.0)
-      rake (~> 13.0)
-    pngcheck (0.3.1-arm64-darwin)
-      bundler (~> 2.3, >= 2.3.22)
-      ffi (~> 1.0)
-      rake (~> 13.0)
-    pngcheck (0.3.1-x86_64-darwin)
-      bundler (~> 2.3, >= 2.3.22)
-      ffi (~> 1.0)
-      rake (~> 13.0)
-    pngcheck (0.3.1-x86_64-linux)
-      bundler (~> 2.3, >= 2.3.22)
-      ffi (~> 1.0)
-      rake (~> 13.0)
-    pngcheck (0.3.1-x86_64-linux-musl)
-      bundler (~> 2.3, >= 2.3.22)
-      ffi (~> 1.0)
-      rake (~> 13.0)
     premailer (1.27.0)
       addressable
       css_parser (>= 1.19.0)
@@ -859,6 +823,7 @@ GEM
       date
     timeout (0.4.3)
     tokenizer (0.3.0)
+    tsort (0.2.0)
     ttfunk (1.8.0)
       bigdecimal (~> 3.1)
     twitter_cldr (6.14.0)
@@ -923,7 +888,6 @@ PLATFORMS
   arm-linux-gnu
   arm-linux-musl
   arm64-darwin
-  ruby
   x86-linux
   x86-linux-gnu
   x86-linux-musl
@@ -932,7 +896,15 @@ PLATFORMS
   x86_64-linux-musl
 
 DEPENDENCIES
+  base64
+  benchmark
+  csv
+  faraday-retry
   metanorma-cli (= 1.13.4)
+  ostruct
+  tsort
+  uri
+  win32ole
 
 BUNDLED WITH
-   2.6.9
+  4.1.1

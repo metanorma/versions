@@ -1,22 +1,44 @@
 GEM
   remote: https://rubygems.org/
   specs:
-    addressable (2.7.0)
-      public_suffix (>= 2.0.2, < 5.0)
+    addressable (2.10.0)
+      public_suffix (>= 2.0.2, < 8.0)
     asciidoctor (2.0.10)
     asciimath (1.0.9)
+    base64 (0.3.0)
+    benchmark (0.5.0)
     bibtex-ruby (5.1.4)
       latex-decode (~> 0.0)
+    bigdecimal (4.1.3)
     camertron-eprun (1.1.1)
+    canon (0.1.3)
+      compare-xml
+      diffy
+      json
+      nokogiri
     cldr-plurals-runtime-rb (1.0.1)
     cnccs (0.1.5)
+    compare-xml (1.0.2)
+      nokogiri (>= 1.6)
     concurrent-ruby (1.1.6)
+    connection_pool (3.0.3)
+    csv (3.3.7)
+    date (3.6.0)
+    diffy (3.4.4)
     domain_name (0.5.20190701)
       unf (>= 0.0.5, < 1.0.0)
     down (5.1.1)
       addressable (~> 2.5)
-    faraday (1.0.1)
-      multipart-post (>= 1.2, < 3)
+    faraday (2.15.1)
+      faraday-net_http (>= 2.0, < 3.6)
+      json
+      logger
+    faraday-follow_redirects (0.5.0)
+      faraday (>= 1, < 3)
+    faraday-net_http (3.5.0)
+      net-http (~> 0.5)
+    faraday-retry (2.4.0)
+      faraday (~> 2.0)
     ffi (1.12.2)
     ffi-compiler2 (2.0.0)
       ffi (>= 1.0.0)
@@ -56,14 +78,56 @@ GEM
       thread_safe
       uuidtools
     isoics (0.1.8)
+    json (3.2.0)
     latex-decode (0.3.1)
     libmspack (0.1.0)
       ffi
       ffi-compiler2 (>= 2.0.0)
+    lightly (0.4.0)
     liquid (4.0.3)
+    loc_marc (0.2.0)
+      nokogiri
+      shale
+    loc_mods (0.3.1)
+      loc_marc (~> 0.2)
+      lutaml-model (~> 0.8.0)
+      thor
+    logger (1.7.0)
+    lutaml-hal (0.2.6)
+      faraday (~> 2.0)
+      faraday-follow_redirects (~> 0.3)
+      lutaml-model
+      lutaml-store (~> 0.3)
+      rainbow (~> 3.0)
+    lutaml-model (0.8.100)
+      base64
+      bigdecimal
+      canon
+      concurrent-ruby
+      liquid (>= 4.0, < 6.0)
+      moxml (~> 0.5.84)
+      ostruct
+      rubyzip (~> 3.7)
+      thor
+    lutaml-store (0.3.2)
+      lutaml-model (~> 0.8.15)
+      rubyzip (>= 2.3, < 4)
     mathml2asciimath (0.0.10)
       htmlentities (~> 4.3.4)
       nokogiri (>= 1.10.4)
+    mechanize (2.14.2)
+      addressable (~> 2.8)
+      base64
+      domain_name (~> 0.5, >= 0.5.20190701)
+      http-cookie (~> 1.0, >= 1.0.3)
+      mime-types (~> 3.3)
+      net-http-digest_auth (~> 1.4, >= 1.4.1)
+      net-http-persistent (>= 2.5.2, < 5.0.dev)
+      nkf
+      nokogiri (~> 1.11, >= 1.11.2)
+      rubyntlm (~> 0.6, >= 0.6.3)
+      webrick (~> 1.7)
+      webrobots (~> 0.1.2)
     metanorma (1.0.5)
       asciidoctor
       htmlentities
@@ -182,83 +246,220 @@ GEM
       mime-types-data (~> 3.2015)
     mime-types-data (3.2020.0512)
     mimemagic (0.3.5)
-    mini_portile2 (2.4.0)
+    mini_portile2 (2.8.9)
     mn2pdf (1.14)
-    multipart-post (2.1.1)
-    nokogiri (1.10.9)
-      mini_portile2 (~> 2.4.0)
+    moxml (0.5.178)
+    net-http (0.10.0)
+      net-protocol (>= 0.3.0)
+      uri (>= 0.11.1)
+    net-http-digest_auth (1.4.1)
+    net-http-persistent (4.0.8)
+      connection_pool (>= 2.2.4, < 4)
+    net-protocol (0.4.0)
+      timeout
+    nkf (0.3.0)
+    nokogiri (1.19.7)
+      mini_portile2 (~> 2.8.2)
+      racc (~> 1.4)
     optout (0.0.2)
+    ostruct (0.6.3)
+    parallel (1.28.0)
+    parslet (2.0.0)
+    psych (5.2.6)
+      date
+      stringio
+    pubid (1.15.21)
+      pubid-bsi (= 1.15.21)
+      pubid-ccsds (= 1.15.21)
+      pubid-cen (= 1.15.21)
+      pubid-core (= 1.15.21)
+      pubid-etsi (= 1.15.21)
+      pubid-iec (= 1.15.21)
+      pubid-ieee (= 1.15.21)
+      pubid-iho (= 1.15.21)
+      pubid-iso (= 1.15.21)
+      pubid-itu (= 1.15.21)
+      pubid-jis (= 1.15.21)
+      pubid-nist (= 1.15.21)
+      pubid-plateau (= 1.15.21)
+    pubid-bsi (1.15.21)
+      parslet
+      pubid-cen (= 1.15.21)
+      pubid-core (= 1.15.21)
+      pubid-iec (= 1.15.21)
+      pubid-iso (= 1.15.21)
+    pubid-ccsds (1.15.21)
+      parslet
+      pubid-core (= 1.15.21)
+    pubid-cen (1.15.21)
+      parslet
+      pubid-core (= 1.15.21)
+      pubid-iec (= 1.15.21)
+      pubid-iso (= 1.15.21)
+    pubid-core (1.15.21)
+      parslet
+    pubid-etsi (1.15.21)
+      parslet
+      pubid-core (= 1.15.21)
+    pubid-iec (1.15.21)
+      parslet
+      pubid-core (= 1.15.21)
+    pubid-ieee (1.15.21)
+      parslet (~> 2.0.0)
+      pubid-iso (= 1.15.21)
+    pubid-iho (1.15.21)
+      parslet
+      pubid-core (= 1.15.21)
+    pubid-iso (1.15.21)
+      parslet
+      pubid-core (= 1.15.21)
+    pubid-itu (1.15.21)
+      parslet
+      pubid-core (= 1.15.21)
+    pubid-jis (1.15.21)
+      parslet
+      pubid-core (= 1.15.21)
+    pubid-nist (1.15.21)
+      lightly
+      nokogiri
+      parslet
+      pubid-core (= 1.15.21)
+      rubyzip
+      thor
+    pubid-plateau (1.15.21)
+      parslet
+      pubid-core (= 1.15.21)
     public_suffix (4.0.5)
+    racc (1.8.1)
+    rainbow (3.1.1)
     rake (12.3.3)
     rchardet (1.8.0)
-    relaton (1.0.2)
-      relaton-calconnect (~> 1.0.0)
-      relaton-gb (~> 1.0.0)
-      relaton-iec (~> 1.0.0)
-      relaton-ietf (~> 1.0.0)
-      relaton-iso (~> 1.0.0)
-      relaton-itu (~> 1.0.0)
-      relaton-nist (~> 1.0.0)
-      relaton-ogc (~> 1.0.0)
-      relaton-omg (~> 1.0.0)
-      relaton-un (~> 1.0.0)
-      relaton-w3c (~> 1.0.0)
-    relaton-bib (1.0.2)
-      addressable
+    relaton (1.0.3)
+      relaton-calconnect (>= 1.0.1)
+      relaton-gb (~> 1.0.1)
+      relaton-iec (>= 1.0.1)
+      relaton-ietf (>= 1.0.2)
+      relaton-iso (>= 1.0.3)
+      relaton-itu (>= 1.0.4)
+      relaton-nist (>= 1.0.1)
+      relaton-ogc (>= 1.0.1)
+      relaton-omg (>= 1.0.1)
+      relaton-un (>= 1.0.1)
+      relaton-w3c (>= 1.0.1)
+    relaton-bib (2.1.9)
       bibtex-ruby
       iso639
-      nokogiri
-    relaton-calconnect (1.0.0)
-      faraday
-      relaton-iso-bib (~> 1.0.0)
+      isoics (~> 0.1.0)
+      lutaml-model (~> 0.8.0)
+      nokogiri (>= 1.16)
+      psych (~> 5.2.0)
+      relaton-core (~> 0.0.8)
+      relaton-logger (~> 0.2.0)
+      rfcxml (~> 0.4.3)
+    relaton-calconnect (2.1.3)
+      addressable (~> 2.8)
+      mechanize (~> 2.10)
+      relaton-bib (~> 2.1.0)
+      relaton-core (~> 0.0.12)
+      relaton-index (~> 0.2.0)
+      rubyzip (~> 3.7)
     relaton-cli (1.0.1)
       liquid
       relaton (~> 1.0.0)
       thor
-    relaton-gb (1.0.0)
+    relaton-core (0.0.13)
+      nokogiri (>= 1.16)
+      psych (~> 5.2.0)
+      relaton-logger (~> 0.2.0)
+    relaton-gb (1.0.2)
       cnccs (~> 0.1.1)
       gb-agencies (~> 0.0.1)
-      relaton-iso-bib (~> 1.0.0)
-    relaton-iec (1.0.0)
+      relaton-iso-bib (>= 1.0.1)
+    relaton-iec (2.1.2)
       addressable
-      relaton-iso-bib (~> 1.0.0)
-    relaton-ietf (1.0.0)
-      relaton-bib (~> 1.0.0)
+      base64
+      pubid-iec (~> 1.15.21)
+      relaton-core (~> 0.0.13)
+      relaton-index (~> 0.2.20)
+      relaton-iso (~> 2.1.0)
+      rubyzip
+    relaton-ietf (2.1.3)
+      base64
+      parallel (~> 1.26)
+      relaton-bib (~> 2.1.0)
+      relaton-core (~> 0.0.13)
+      relaton-index (~> 0.2.3)
     relaton-iev (1.0.0)
       relaton (~> 1)
-    relaton-iso (1.0.2)
-      relaton-iec (~> 1.0.0)
-      relaton-iso-bib (~> 1.0.0)
-    relaton-iso-bib (1.0.0)
+    relaton-index (0.2.24)
+      pubid-core (~> 1.15.6)
+      relaton-logger (~> 0.2.0)
+      rubyzip (~> 3.7)
+    relaton-iso (2.1.6)
       isoics (~> 0.1.6)
-      relaton-bib (~> 1.0.0)
-    relaton-itu (1.0.2)
-      relaton-iso-bib (~> 1.0.0)
-    relaton-nist (1.0.0)
-      relaton-bib (~> 1.0.0)
+      pubid-iso (~> 1.15.20)
+      relaton-bib (~> 2.1.0)
+      relaton-core (~> 0.0.12)
+      relaton-index (~> 0.2.12)
+    relaton-iso-bib (1.0.1)
+      isoics (~> 0.1.6)
+      relaton-bib (>= 1.0.3)
+    relaton-itu (2.1.2)
+      mechanize (~> 2.10)
+      parslet (~> 2.0.0)
+      relaton-bib (~> 2.1.0)
+      relaton-core (~> 0.0.13)
+      relaton-index (~> 0.2.0)
+    relaton-logger (0.2.4)
+      logger (~> 1.6)
+    relaton-nist (2.1.1)
+      base64
+      loc_mods (~> 0.3.0)
+      mechanize (~> 2.0)
+      pubid (~> 1.15.6)
+      relaton-bib (~> 2.1.0)
+      relaton-core (~> 0.0.13)
+      relaton-index (~> 0.2.0)
       rubyzip
-    relaton-ogc (1.0.0)
-      faraday (~> 1.0.0)
-      relaton-iso-bib (~> 1.0.0)
-    relaton-omg (1.0.0)
-      relaton-bib (~> 1.0.0)
-    relaton-un (1.0.0)
-      faraday
-      http-cookie
-      relaton-iso-bib (~> 1.0.0)
-      unf_ext (>= 0.0.7.7)
-    relaton-w3c (1.0.0)
-      relaton-bib (>= 1.0.0)
+    relaton-ogc (2.1.1)
+      faraday (~> 2.7)
+      relaton-core (~> 0.0.13)
+      relaton-index (~> 0.2.0)
+      relaton-iso (~> 2.1.0)
+    relaton-omg (2.1.0)
+      base64
+      mechanize (~> 2.8)
+      relaton-bib (~> 2.1.0)
+      relaton-core (~> 0.0.13)
+    relaton-un (2.1.1)
+      addressable (~> 2.8)
+      faraday (~> 2.7)
+      relaton-bib (~> 2.1.0)
+      relaton-core (~> 0.0.13)
+    relaton-w3c (2.1.4)
+      relaton-bib (~> 2.1.0)
+      relaton-core (~> 0.0.13)
+      relaton-index (~> 0.2.8)
+      w3c_api (~> 0.3.2)
+    rfcxml (0.4.6)
+      lutaml-model (~> 0.8.0)
     roman-numerals (0.3.0)
     ruby-jing (0.0.1)
       optout (>= 0.0.2)
-    rubyzip (2.3.0)
+    rubyntlm (0.6.8)
+      base64
+    rubyzip (3.7.1)
     sassc (2.2.1)
       ffi (~> 1.9)
+    shale (1.2.2)
+      bigdecimal
     sterile (1.0.16)
       nokogiri (>= 1.10.8)
+    stringio (3.2.0)
     thor (0.20.3)
     thread_safe (0.3.6)
+    timeout (0.6.1)
+    tsort (0.2.0)
     twitter_cldr (4.4.5)
       camertron-eprun
       cldr-plurals-runtime-rb (~> 1.0)
@@ -271,13 +472,32 @@ GEM
       unf_ext
     unf_ext (0.0.7.7)
     unicode2latex (0.0.3)
+    uri (1.1.2)
     uuidtools (2.1.5)
+    w3c_api (0.3.4)
+      faraday
+      faraday-follow_redirects
+      faraday-retry (~> 2.0)
+      lutaml-hal (~> 0.2.1)
+      lutaml-model (~> 0.8.0)
+      nokogiri
+      rainbow
+      thor
+    webrick (1.9.2)
+    webrobots (0.1.3)
 
 PLATFORMS
-  ruby
 
 DEPENDENCIES
+  base64
+  benchmark
+  csv
+  faraday-retry
   metanorma-cli (= 1.2.12)
+  ostruct
+  tsort
+  uri
+  win32ole
 
 BUNDLED WITH
-   2.1.4
+  4.1.1

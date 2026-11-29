@@ -1068,6 +1068,7 @@ GEM
     timeout (0.6.1)
     tokenizer (0.3.0)
     track_open_instances (0.1.15)
+    tsort (0.2.0)
     twitter_cldr (6.14.0)
       base64
       camertron-eprun
@@ -1179,7 +1180,15 @@ PLATFORMS
   x86_64-linux-musl
 
 DEPENDENCIES
+  base64
+  benchmark
+  csv
+  faraday-retry
   metanorma-cli (= 1.18.2)
+  ostruct
+  tsort
+  uri
+  win32ole
 
 CHECKSUMS
   activesupport (8.1.4) sha256=891dd3fe43c4fc8391934b237b1189bb1f661c932a84a840043db9d46a4e80df
@@ -1479,6 +1488,7 @@ CHECKSUMS
   timeout (0.6.1) sha256=78f57368a7e7bbadec56971f78a3f5ecbcfb59b7fcbb0a3ed6ddc08a5094accb
   tokenizer (0.3.0) sha256=f3fea578e7a2f9a9ae22de432ea1254e22ed1fc2e58e0ee670a0273582f51520
   track_open_instances (0.1.15) sha256=7f0e48821e6b4c881daaa40fb1583e308937c22a9c84883c150b399c3b5c3029
+  tsort (0.2.0) sha256=9650a793f6859a43b6641671278f79cfead60ac714148aabe4e3f0060480089f
   twitter_cldr (6.14.0) sha256=5d18c23097008bcda542a260535766fdfc49d982d5eedf2486d19f368aa8c7a4
   tzinfo (2.0.6) sha256=8daf828cc77bcf7d63b0e3bdb6caa47e2272dcfaf4fbfe46f8c3a9df087a829b
   tzinfo-data (1.2026.6) sha256=fefda3d5a0f26730d7464f2853ceb021cb2eb1f1f504da2108ea1ce5d5309670

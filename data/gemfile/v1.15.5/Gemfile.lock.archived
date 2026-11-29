@@ -112,6 +112,8 @@ GEM
     faraday-net_http_persistent (2.3.1)
       faraday (~> 2.5)
       net-http-persistent (>= 4.0.4, < 5)
+    faraday-retry (2.4.0)
+      faraday (~> 2.0)
     ffi (1.17.4)
     ffi (1.17.4-aarch64-linux-gnu)
     ffi (1.17.4-aarch64-linux-musl)
@@ -470,6 +472,7 @@ GEM
     optout (0.0.2)
     oscal (0.1.1)
       yaml
+    ostruct (0.6.3)
     ox (2.14.23)
       bigdecimal (>= 3.0)
     paint (2.3.0)
@@ -850,6 +853,7 @@ GEM
     timeout (0.6.1)
     tokenizer (0.3.0)
     track_open_instances (0.1.15)
+    tsort (0.2.0)
     twitter_cldr (6.14.0)
       base64
       camertron-eprun
@@ -928,7 +932,15 @@ PLATFORMS
   x86_64-linux-musl
 
 DEPENDENCIES
+  base64
+  benchmark
+  csv
+  faraday-retry
   metanorma-cli (= 1.15.5)
+  ostruct
+  tsort
+  uri
+  win32ole
 
 BUNDLED WITH
-   2.6.9
+  4.1.1
