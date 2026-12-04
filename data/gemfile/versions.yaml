@@ -1,9 +1,9 @@
 ---
 metadata:
-  generated_at: '2026-12-04T09:15:00Z'
+  generated_at: '2026-12-04T18:06:50Z'
   source: :gemfile
   count: 148
-  latest_version: 1.19.0
+  latest_version: 1.19.0.pre.20261204
 versions:
 - version: 1.1.6
   published_at: '2019-04-07T02:16:57Z'
@@ -880,7 +880,7 @@ versions:
     published_via: workflow
     workflow_run_id: 46280053138
     workflow_url: https://github.com/metanorma/metanorma-cli/actions/runs/46280053138
-    annotation: 'rubygems-release.yml post-publish writer (ci#367)'
+    annotation: rubygems-release.yml post-publish writer (ci#367)
 - version: 1.18.11
   published_at: '2026-12-03T06:26:15Z'
   parsed_at: '2026-12-04T00:45:19Z'
@@ -892,28 +892,22 @@ versions:
     published_via: workflow
     workflow_run_id: 46670130156
     workflow_url: https://github.com/metanorma/metanorma-cli/actions/runs/46670130156
-    annotation: 'rubygems-release.yml post-publish writer (ci#367)'
+    annotation: rubygems-release.yml post-publish writer (ci#367)
+- version: 1.19.0
+  published_at: '2026-12-04T17:59:27Z'
+  parsed_at: '2026-12-04T18:06:50Z'
+  gemfile_exists: true
+  gemfile_path: v1.19.0/Gemfile
+  gemfile_lock_path: v1.19.0/Gemfile.lock.archived
 - version: 1.19.0.pre.20261204
-  published_at: null
+  published_at:
   parsed_at: '2026-12-04T06:44:03Z'
   gemfile_exists: false
-  gemfile_path: null
-  gemfile_lock_path: null
+  gemfile_path:
+  gemfile_lock_path:
   rubygems_created_at: '2026-12-04T06:36:55Z'
   release_provenance:
     published_via: workflow
     workflow_run_id: 47282660785
     workflow_url: https://github.com/metanorma/metanorma-cli/actions/runs/47282660785
-    annotation: 'rubygems-release.yml post-publish writer (ci#367)'
-- version: 1.19.0
-  published_at: null
-  parsed_at: '2026-12-04T08:46:08Z'
-  gemfile_exists: false
-  gemfile_path: null
-  gemfile_lock_path: null
-  rubygems_created_at: '2026-12-04T08:45:58Z'
-  release_provenance:
-    published_via: workflow
-    workflow_run_id: 47297556644
-    workflow_url: https://github.com/metanorma/metanorma-cli/actions/runs/47297556644
-    annotation: 'rubygems-release.yml post-publish writer (ci#367)'
+    annotation: rubygems-release.yml post-publish writer (ci#367)
