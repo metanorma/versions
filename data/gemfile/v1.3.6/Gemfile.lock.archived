@@ -284,6 +284,7 @@ GEM
     uuidtools (2.2.0)
 
 PLATFORMS
+  x86_64-linux
 
 DEPENDENCIES
   base64
