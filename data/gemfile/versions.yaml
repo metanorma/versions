@@ -1,9 +1,9 @@
 ---
 metadata:
-  generated_at: '2026-11-29T16:53:24Z'
+  generated_at: '2026-12-04T00:45:19Z'
   source: :gemfile
-  count: 144
-  latest_version: 1.18.9
+  count: 146
+  latest_version: 1.18.11
 versions:
 - version: 1.1.6
   published_at: '2019-04-07T02:16:57Z'
@@ -869,3 +869,15 @@ versions:
   gemfile_exists: true
   gemfile_path: v1.18.9/Gemfile
   gemfile_lock_path: v1.18.9/Gemfile.lock.archived
+- version: 1.18.10
+  published_at: '2026-12-03T06:28:17Z'
+  parsed_at: '2026-12-04T00:44:59Z'
+  gemfile_exists: true
+  gemfile_path: v1.18.10/Gemfile
+  gemfile_lock_path: v1.18.10/Gemfile.lock.archived
+- version: 1.18.11
+  published_at: '2026-12-03T06:26:15Z'
+  parsed_at: '2026-12-04T00:45:19Z'
+  gemfile_exists: true
+  gemfile_path: v1.18.11/Gemfile
+  gemfile_lock_path: v1.18.11/Gemfile.lock.archived
