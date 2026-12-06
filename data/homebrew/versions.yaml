@@ -1,9 +1,9 @@
 ---
 metadata:
-  generated_at: '2026-02-10T11:24:35Z'
-  source: homebrew
-  count: 112
-  latest_version: 1.13.2
+  generated_at: '2026-12-06T09:55:23Z'
+  source: :homebrew
+  count: 115
+  latest_version: 1.19.1
 versions:
 - version: 1.1.0
   published_at:
@@ -565,3 +565,18 @@ versions:
   parsed_at:
   tag_name: v1.13.2
   commit_sha: 99b12631fa5b5c4a078e0cdf7dd4376dd7587329
+- version: 1.17.0
+  published_at:
+  parsed_at:
+  tag_name: v1.17.0
+  commit_sha: a3bacf1282bf1ad284100f5c424a58daa0faf315
+- version: 1.18.9
+  published_at:
+  parsed_at:
+  tag_name: v1.18.9
+  commit_sha: a4ebda691ba3f4fb75a13ee74ece2f40a572ac67
+- version: 1.19.1
+  published_at:
+  parsed_at:
+  tag_name: v1.19.1
+  commit_sha: 067bd01bc27a3fa2d2ec874bc02539a28a561cb8
