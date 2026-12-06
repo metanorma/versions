@@ -1,9 +1,9 @@
 ---
 metadata:
-  generated_at: '2026-03-13T07:00:22Z'
+  generated_at: '2026-12-06T11:31:39Z'
   source: :snap
-  count: 128
-  latest_version: 1.14.4
+  count: 133
+  latest_version: 1.19.1
 versions:
 - version: 1.2.11
   published_at: '2020-05-13T18:41:08Z'
@@ -1536,4 +1536,192 @@ versions:
     arch: arm64
   - name: edge
     revision: 288
+    arch: amd64
+- version: 1.17.0
+  published_at: '2026-10-22T12:51:56Z'
+  parsed_at: '2026-12-06T11:31:39Z'
+  channels:
+  - name: beta
+    revision: 297
+    arch: arm64
+  - name: candidate
+    revision: 297
+    arch: arm64
+  - name: edge
+    revision: 297
+    arch: arm64
+  - name: stable
+    revision: 297
+    arch: arm64
+  - name: beta
+    revision: 296
+    arch: amd64
+  - name: candidate
+    revision: 296
+    arch: amd64
+  - name: edge
+    revision: 296
+    arch: amd64
+  - name: stable
+    revision: 296
+    arch: amd64
+  - name: beta
+    revision: 295
+    arch: amd64
+  - name: candidate
+    revision: 295
+    arch: amd64
+  - name: stable
+    revision: 295
+    arch: amd64
+  - name: beta
+    revision: 294
+    arch: arm64
+  - name: candidate
+    revision: 294
+    arch: arm64
+  - name: stable
+    revision: 294
+    arch: arm64
+  - name: beta
+    revision: 293
+    arch: amd64
+  - name: edge
+    revision: 293
+    arch: amd64
+  - name: beta
+    revision: 292
+    arch: arm64
+  - name: edge
+    revision: 292
+    arch: arm64
+- version: 1.18.7
+  published_at: '2026-11-28T16:26:55Z'
+  parsed_at: '2026-12-06T11:31:39Z'
+  channels:
+  - name: beta
+    revision: 301
+    arch: arm64
+  - name: candidate
+    revision: 301
+    arch: arm64
+  - name: stable
+    revision: 301
+    arch: arm64
+  - name: beta
+    revision: 300
+    arch: amd64
+  - name: candidate
+    revision: 300
+    arch: amd64
+  - name: stable
+    revision: 300
+    arch: amd64
+  - name: beta
+    revision: 299
+    arch: arm64
+  - name: edge
+    revision: 299
+    arch: arm64
+  - name: beta
+    revision: 298
+    arch: amd64
+  - name: edge
+    revision: 298
+    arch: amd64
+- version: 1.18.9
+  published_at: '2026-11-30T11:10:11Z'
+  parsed_at: '2026-12-06T11:31:39Z'
+  channels:
+  - name: beta
+    revision: 305
+    arch: amd64
+  - name: edge
+    revision: 305
+    arch: amd64
+  - name: beta
+    revision: 304
+    arch: arm64
+  - name: edge
+    revision: 304
+    arch: arm64
+  - name: beta
+    revision: 303
+    arch: arm64
+  - name: candidate
+    revision: 303
+    arch: arm64
+  - name: stable
+    revision: 303
+    arch: arm64
+  - name: beta
+    revision: 302
+    arch: amd64
+  - name: candidate
+    revision: 302
+    arch: amd64
+  - name: stable
+    revision: 302
+    arch: amd64
+- version: 1.19.0
+  published_at: '2026-12-05T16:33:01Z'
+  parsed_at: '2026-12-06T11:31:39Z'
+  channels:
+  - name: beta
+    revision: 309
+    arch: arm64
+  - name: edge
+    revision: 309
+    arch: arm64
+  - name: beta
+    revision: 308
+    arch: amd64
+  - name: edge
+    revision: 308
+    arch: amd64
+  - name: beta
+    revision: 307
+    arch: amd64
+  - name: candidate
+    revision: 307
+    arch: amd64
+  - name: stable
+    revision: 307
+    arch: amd64
+  - name: beta
+    revision: 306
+    arch: arm64
+  - name: candidate
+    revision: 306
+    arch: arm64
+  - name: stable
+    revision: 306
+    arch: arm64
+- version: 1.19.1
+  published_at: '2026-12-06T07:02:01Z'
+  parsed_at: '2026-12-06T11:31:39Z'
+  channels:
+  - name: beta
+    revision: 313
+    arch: arm64
+  - name: candidate
+    revision: 313
+    arch: arm64
+  - name: stable
+    revision: 313
+    arch: arm64
+  - name: beta
+    revision: 312
+    arch: amd64
+  - name: candidate
+    revision: 312
+    arch: amd64
+  - name: stable
+    revision: 312
+    arch: amd64
+  - name: edge
+    revision: 311
+    arch: arm64
+  - name: edge
+    revision: 310
     arch: amd64
