@@ -1,9 +1,9 @@
 ---
 metadata:
-  generated_at: '2026-12-06T11:31:39Z'
+  generated_at: '2026-12-12T00:22:29Z'
   source: :snap
-  count: 133
-  latest_version: 1.19.1
+  count: 134
+  latest_version: 1.19.2
 versions:
 - version: 1.2.11
   published_at: '2020-05-13T18:41:08Z'
@@ -1724,4 +1724,32 @@ versions:
     arch: arm64
   - name: edge
     revision: 310
+    arch: amd64
+- version: 1.19.2
+  published_at: '2026-12-10T07:52:13Z'
+  parsed_at: '2026-12-12T00:22:29Z'
+  channels:
+  - name: beta
+    revision: 319
+    arch: arm64
+  - name: candidate
+    revision: 319
+    arch: arm64
+  - name: edge
+    revision: 319
+    arch: arm64
+  - name: stable
+    revision: 319
+    arch: arm64
+  - name: beta
+    revision: 318
+    arch: amd64
+  - name: candidate
+    revision: 318
+    arch: amd64
+  - name: edge
+    revision: 318
+    arch: amd64
+  - name: stable
+    revision: 318
     arch: amd64
