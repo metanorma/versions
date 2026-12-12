@@ -1,9 +1,9 @@
 ---
 metadata:
-  generated_at: '2026-12-06T11:21:30Z'
+  generated_at: '2026-12-12T00:35:18Z'
   source: :binary
-  count: 193
-  latest_version: 1.19.1
+  count: 194
+  latest_version: 1.19.2
 versions:
 - version: 0.0.4
   published_at: '2019-10-06T10:37:27+00:00'
@@ -5558,4 +5558,78 @@ versions:
     filename: metanorma-windows-x86_64.exe.zip
     url: https://github.com/metanorma/packed-metanorma/releases/download/v1.19.1/metanorma-windows-x86_64.exe.zip
     size: 465491353
+    arch: x86_64
+- version: 1.19.2
+  published_at: '2026-12-08T06:28:45+00:00'
+  parsed_at: '2026-12-12T00:35:18.476556+00:00'
+  tag_name: v1.19.2
+  html_url: https://github.com/metanorma/packed-metanorma/releases/tag/v1.19.2
+  platforms:
+  - name: darwin
+    format: tgz
+    filename: metanorma-darwin-arm64.tgz
+    url: https://github.com/metanorma/packed-metanorma/releases/download/v1.19.2/metanorma-darwin-arm64.tgz
+    size: 402447208
+    arch: arm64
+  - name: darwin
+    format: tgz
+    filename: metanorma-darwin-x86_64.tgz
+    url: https://github.com/metanorma/packed-metanorma/releases/download/v1.19.2/metanorma-darwin-x86_64.tgz
+    size: 399641390
+    arch: x86_64
+  - name: linux
+    format: tgz
+    filename: metanorma-linux-arm64.tgz
+    url: https://github.com/metanorma/packed-metanorma/releases/download/v1.19.2/metanorma-linux-arm64.tgz
+    size: 507605221
+    arch: arm64
+  - name: linux
+    format: tgz
+    filename: metanorma-linux-musl-arm64.tgz
+    url: https://github.com/metanorma/packed-metanorma/releases/download/v1.19.2/metanorma-linux-musl-arm64.tgz
+    size: 509139951
+    arch: arm64
+    variant: musl
+  - name: linux
+    format: tgz
+    filename: metanorma-linux-musl-x86_64.tgz
+    url: https://github.com/metanorma/packed-metanorma/releases/download/v1.19.2/metanorma-linux-musl-x86_64.tgz
+    size: 516194022
+    arch: x86_64
+    variant: musl
+  - name: linux
+    format: tgz
+    filename: metanorma-linux-x86_64.tgz
+    url: https://github.com/metanorma/packed-metanorma/releases/download/v1.19.2/metanorma-linux-x86_64.tgz
+    size: 516470358
+    arch: x86_64
+  - name: macos
+    format: pkg
+    filename: metanorma-setup-1.19.2-macos-arm64.pkg
+    url: https://github.com/metanorma/packed-metanorma/releases/download/v1.19.2/metanorma-setup-1.19.2-macos-arm64.pkg
+    size: 29714467
+    arch: arm64
+  - name: macos
+    format: pkg
+    filename: metanorma-setup-1.19.2-macos-x86_64.pkg
+    url: https://github.com/metanorma/packed-metanorma/releases/download/v1.19.2/metanorma-setup-1.19.2-macos-x86_64.pkg
+    size: 31733068
+    arch: x86_64
+  - name: windows
+    format: msi
+    filename: metanorma-setup-1.19.2-windows-ucrt64.msi
+    url: https://github.com/metanorma/packed-metanorma/releases/download/v1.19.2/metanorma-setup-1.19.2-windows-ucrt64.msi
+    size: 40235008
+    variant: ucrt64
+  - name: windows
+    format: exe
+    filename: metanorma-windows-x86_64.exe
+    url: https://github.com/metanorma/packed-metanorma/releases/download/v1.19.2/metanorma-windows-x86_64.exe
+    size: 618443479
+    arch: x86_64
+  - name: windows
+    format: zip
+    filename: metanorma-windows-x86_64.exe.zip
+    url: https://github.com/metanorma/packed-metanorma/releases/download/v1.19.2/metanorma-windows-x86_64.exe.zip
+    size: 466768287
     arch: x86_64
