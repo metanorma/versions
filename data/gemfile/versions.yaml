@@ -2,8 +2,8 @@
 metadata:
   generated_at: '2026-12-25T00:28:30Z'
   source: :gemfile
-  count: 173
-  latest_version: 1.19.10
+  count: 174
+  latest_version: 1.19.16
 versions:
 - version: 1.1.6
   published_at: '2019-04-07T02:16:57Z'
@@ -1222,4 +1222,16 @@ versions:
     published_via: workflow
     workflow_run_id: 45736990391
     workflow_url: https://github.com/metanorma/metanorma-cli/actions/runs/45736990391
+    annotation: 'rubygems-release.yml post-publish writer (ci#367)'
+- version: 1.19.16
+  published_at: null
+  parsed_at: '2026-12-30T18:57:22Z'
+  gemfile_exists: false
+  gemfile_path: null
+  gemfile_lock_path: null
+  rubygems_created_at: '2026-12-30T18:57:12Z'
+  release_provenance:
+    published_via: workflow
+    workflow_run_id: 52810916650
+    workflow_url: https://github.com/metanorma/metanorma-cli/actions/runs/52810916650
     annotation: 'rubygems-release.yml post-publish writer (ci#367)'
